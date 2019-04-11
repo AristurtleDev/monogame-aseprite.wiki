@@ -21,11 +21,11 @@ After adding the Nuget package, the **MonoGame.Aseprite.ContentPipelin.dll** fil
 
 In Visual Studio, open the MonoGame Pipeline Tool for your project by double clicking the **Content.mgbc** located in the content folder in the Solution Explorer.  
 
-![open-pipeline-tool](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/open-pipeline-tool.png)  
+![open-pipeline-tool](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/downloading-and-adding-references/open-pipeline-tool.png)  
 
 This will open the MonoGame Pipeline Tool for your project. 
 
-![pipeline-tool](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/pipeline-tool.png)  
+![pipeline-tool](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/downloading-and-adding-references/pipeline-tool.png)  
 
 Now, you need to add the reference to the **MonoGame.Aseprite.ContentPipeline.dll** to the pipeline tool.  To do so, complete the following steps.
 
