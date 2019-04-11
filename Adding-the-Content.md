@@ -10,14 +10,14 @@ The following are required in order to complete these the steps in this guide.
 The following steps will show you how to add the sprite sheet and .json file to your project.
 1. Open the MonoGame Pipeline Tool for your project
 2. Choose to add an Existing Item.  This can be done by clicking Edit, then Add, the Existing Item, or by right-clicking in the project box and selecting Add, then Existing Item.  
-![add-existing-item](uploads/849b4a6befff1347dc2456e390b57d8b/add-existing-item.png)  
+![add-existing-item](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/adding-content/add-existing-item.png)  
 3. Select the sprite sheet image you exported from Aseprite and add it.
 4. Repeat step 2 and 3, but this time select the .json file that you exported from Aseprite.
 5. The sprite sheet image can be imported using the default importer and processor
 6. Click the .json file inside the Project box in the top left.
 7. Ensure that the Improter and the Processor in the properties box for the .json file say **Aseprite Animation Importer** and **Aseprite Animation Processor**.  If it does not show this, click there to select it from the list of importers and processors.  If you do not see these importers and processors as options to choose, this means you do not have the correct reference in the Pipeline Tool. Go back to the [Add Reference To MonoGame Pipeline Tool](add-reference-to-monogame-pipeline-tool) guide and complete all the steps there.  
 
-![importer-processor](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/importer-processor.png)
+![importer-processor](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/adding-content/importer-processor.png)
 
 8. Save the project and then select Rebuild.  If all is successful, then you are good to go.
 
