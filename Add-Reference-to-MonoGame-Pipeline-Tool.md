@@ -9,11 +9,11 @@ You can obtain the files needed by downloading the current release zip file loca
 ## Instructions
 In Visual Studio, open the MonoGame Pipeline Tool for your project by double clicking the **Content.mgbc** located in the content folder in the Solution Explorer.  
 
-![open-pipeline-tool](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/open-pipeline-tool.png)  
+![open-pipeline-tool](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/add-reference-to-monogame-pipeline-tool/open-pipeline-tool.png)  
 
 This will open the MonoGame Pipeline Tool for your project. 
 
-![pipeline-tool](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/pipeline-tool.png)  
+![pipeline-tool](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/add-reference-to-monogame-pipeline-tool/pipeline-tool.png)  
 
 Now, you need to add the reference to the **MonoGame.Aseprite.ContentPipeline.dll** to the pipeline tool.  To do so, complete the following steps.
 
@@ -27,7 +27,7 @@ Now, you need to add the reference to the **MonoGame.Aseprite.ContentPipeline.dl
 * Close the MonoGame Pipeline Tool window.  If you are asked to save first, choose **Yes** to save.  
 
 The following gif goes through the steps above for reference.  
-![add-reference-to-pipeline](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/add-reference-to-pipeline.gif)  
+![add-reference-to-pipeline](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/add-reference-to-monogame-pipeline-tool/add-reference-to-pipeline.gif)  
 
 That's it for adding the reference to your MonoGame Pipeline Tool.
 
