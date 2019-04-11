@@ -10,26 +10,26 @@ Once you have finished creating your sprite animation in Aseprite, you'll need t
 If you haven't already, you need to create frame tags for your animation.  Frame tags are a way of giving a logical name to a group of frames in the animation.  For example, in the image below, Frames 2 and 3 in the animation define the "walking down" animation. 
 
 Example of animation with no frame tags  
-![no-frame-tags](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/no-frame-tags.gif)
+![no-frame-tags](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/exporting-from-aseprite/no-frame-tags.gif)
 
 To create a frame tag, just select the frames that are to be grouped together, right-click the selection, and choose **New Tag** from the context menu.  In the dialog that appears, enter the name you would like to give the frame tag, and choose **Ok** to create it. **The name you give the frame tag is important, as this is what you'll reference it by in code later**
 
 Example of adding frame tags to animation  
-![add-frame-tag](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/add-frame-tag.gif)
+![add-frame-tag](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/exporting-from-aseprite/add-frame-tag.gif)
 
 Once you've finished, all of your frames of animation should be tagged.  **Any frames of animation that are not tagged will not be animated in your game.  The tags are how they are referenced**
 
 Example of all frames of animation tagged  
-![frame-tags](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/rame-tags.png)
+![frame-tags](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/exporting-from-aseprite/frame-tags.png)
 
 ## Step 2: Export Sprite Sheet
 Once you've added all of your frame tags, the next step is to export the sprite sheet.  This will produce the image file and the .json file we'll need later for MonoGame.
 
 First select, **Export Sprite Sheet** from the **File** menu.  
-![file-export-sprite-sheet](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/file-export-sprite-sheet.png)
+![file-export-sprite-sheet](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/exporting-from-aseprite/file-export-sprite-sheet.png)
 
 This will open the Export Sprite Sheet dialog.  
-![export-sprite-sheet-dialog](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/export-sprite-sheet-dialog.png)
+![export-sprite-sheet-dialog](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/exporting-from-aseprite/export-sprite-sheet-dialog.png)
 
 The following are the requirements for the settings in this dialog.  Anything in bold is something you need to pay attention to.
 * Sheet Type: You can select whatever you'd like here. 
