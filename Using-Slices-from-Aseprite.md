@@ -4,11 +4,11 @@ Slices in Aseprite provide a nifty little tool to define things for your animati
 ## Creating A Slice
 In Aseprite, to create a slice, first you'll need to select the **Slice Tool**.  You can select this in the toolbox, or by using the  keyboard shortcut "C".
 
-![aseprite-slice-tool](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/aseprite-slice-tool.png)
+![aseprite-slice-tool](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/using-slices-from-aseprite/aseprite-slice-tool.png)
 
 With the tool selected, just drag some where on the image to create the slice rectangle.  
 
-![aseprite-create-slice](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/aseprite-create-slice.gif)
+![aseprite-create-slice](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/using-slices-from-aseprite/aseprite-create-slice.gif)
 
 ### Gotcha #1
 When you create a slice, like above, you'll notice that every frame of animation now contains this slice.  However, if at this point, you were to export the spritesheet, you will notice in the .json file, that the only key added to the slice is for the frame you had selected, and not every frame.  
@@ -21,7 +21,7 @@ Every slice you create in Aseprite is given the default generic name of "slice".
 
 To change the name of a slice, with the slice tool selected, right click the slice, select Properties, and give it a name.  Remember, the name for a slice must be unique if you are creating multiple slice definitions in the animation.  
 
-![aseprite-slice-name](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/aseprite-slice-name.gif)  
+![aseprite-slice-name](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/using-slices-from-aseprite/aseprite-slice-name.gif)  
 
 ### Gotcha #3  
 This is going to be hard to explain, but I'll do my best.  Properties for a slice are as a whole. When you change the name of a slice, or the color (explained below), you only have to change it once. You don't have to do this for every single frame that you want slice information in.  I'm putting this as a gotcha, because i stated twice above about the slice having to have a unique name if you use multiple slice definitions.  I didn't want you going frame by frame and changing the name for a slice each frame and getting confused.  
@@ -33,12 +33,12 @@ You can change the color of a slice in Aseprite. The color information is also i
 
 To change the color of a slice, with the slice tool selected, right click the slice, select Properties, click the little box to the right of the name field, click the color box, and change the color to whatever you want.  
 
-![aseprite-slice-color](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/aseprite-slice-color.gif)  
+![aseprite-slice-color](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/using-slices-from-aseprite/aseprite-slice-color.gif)  
 
 ## Adding Multiple Slice Definitions
 You may have a need to add multiple slices to your animation.  For instance, in the project I'm working on that initially started me making this importer, I needed a way to defined multiple seperate collision box areas for a character, per frame of animation.  To add multiple slice definitions, just create a new slice the same way we did in the section up above.  All the information from above applies when working with this slice as well.
 
-![aseprite-slice-multiple](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/aseprite-slice-multiple.gif)  
+![aseprite-slice-multiple](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/using-slices-from-aseprite/aseprite-slice-multiple.gif)  
 
 ### Gotcha #4  
 **Remember to edit the properties of the new slice so it has a different UNIQUE name.***  
@@ -46,7 +46,7 @@ You may have a need to add multiple slices to your animation.  For instance, in 
 ### Gotcha #5  
 Working with multiple slice definitions, it can be a little difficult if you want to define a smaller slice within the area that another slice area defines. It's possible, but a little cumbersome to work with.  For example, You can't control which slice the mouse is working with if one is inside another.  See the gif below for a demonstration of this. I create a smaller slice, and move it inside the slice on the hat.  Then I try to move the smaller slice, but instead, it's only moving the bigger one.  
 
-![aseprite-slice-multiple-issue](https://github.com/manbeardgames/monogame-aseprite/blob/master/docs/images/aseprite-slice-multiple-issue.gif)  
+![aseprite-slice-multiple-issue](https://github.com/manbeardgames/repository-images/blob/master/monogame-aseprite/wiki/using-slices-from-aseprite/aseprite-slice-multiple-issue.gif)  
 
 
 
